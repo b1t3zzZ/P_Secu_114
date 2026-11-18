@@ -1,0 +1,15 @@
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\bin\Debug\net10.0\P_Secu_Morse.exe
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\bin\Debug\net10.0\P_Secu_Morse.deps.json
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\bin\Debug\net10.0\P_Secu_Morse.runtimeconfig.json
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\bin\Debug\net10.0\P_Secu_Morse.dll
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\bin\Debug\net10.0\P_Secu_Morse.pdb
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.GeneratedMSBuildEditorConfig.editorconfig
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.AssemblyInfoInputs.cache
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.AssemblyInfo.cs
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.csproj.CoreCompileInputs.cache
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.sourcelink.json
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.dll
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\refint\P_Secu_Morse.dll
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.pdb
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\P_Secu_Morse.genruntimeconfig.cache
+D:\114_Module\P_Secu_114\P_Secu_Morse\P_Secu_Morse\obj\Debug\net10.0\ref\P_Secu_Morse.dll
