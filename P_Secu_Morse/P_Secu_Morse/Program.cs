@@ -4,41 +4,31 @@ class Program
 {
     static void Main(string[] args)
     {
-        string[] userInputArray = new string[99];
-        
-        Console.Write("=== Convertisseur de texte en code Morse ===\n");
-        Console.Write("Entrez un mot ou une phrase (sans accents, lettres A-Z) : ");
-        string userInput = Console.ReadLine();
-        
-        Console.Write("Résultat en Morse : ");
-
-        foreach (char c in userInput)
+        do
         {
-            ConvertirLettreEnMorse(char.ToUpper(c));
-        }
-        
-    }
-
-    static void ConvertirLettreEnMorse(char number)
-    {
-        int counter = 0;
-        string[] tabMorse =
-        {
-            ".-", "-...", "-.-.", "-..", ".", "..-.", "--.", "....", "..", ".---",
-            "-.-", ".-..", "--", "-.", "---", ".--.", "--.-", ".-.", "...", "-",
-            "..-", "...-", ".--", "-..-", "-.--", "--.."
-        };
-
-
-        foreach (string c in tabMorse)
-        {
+            Console.Clear();
             
-            if (Convert.ToInt32(number) == counter)
-            {
-                Console.WriteLine(tabMorse[counter]);
-            }
-            counter++;
-        }
+            bool valueOk;
+            int choise;
         
+            Console.WriteLine("=== Couteau Suisse - Utilitaires ===");
+            Console.WriteLine("1. Convertir du texte en code Morse");
+            Console.WriteLine("2. Convertir des nombres entre différentes bases (Décimal <> Binaire <> Octal)");
+            Console.WriteLine("3. (à venir)");
+            Console.Write("Veuillez entrer votre choix : ");
+            valueOk = int.TryParse(Console.ReadLine(), out choise);
+            switch (choise)
+            {
+                case 1:
+                    Convert_Morse.AffichageDeConvertisseur();
+                    break;
+                case 2:
+                    Conversion.Convertion();
+                    break;
+                case 3:
+                    break;
+            }
+
+        }while(true);
     }
 }
