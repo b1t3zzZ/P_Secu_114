@@ -9,8 +9,6 @@ public class Convert_Morse
         
         do
         {
-            
-            
             Console.Clear();
         
             string[] userInputArray = new string[99];

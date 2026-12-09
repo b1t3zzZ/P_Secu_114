@@ -10,7 +10,7 @@ public class Conversion
         int choise;
         int choiseNumber;
         bool valueNumbereOk;
-        
+        string inputNumber = "";
         do
         {
             Console.Clear();
@@ -50,22 +50,21 @@ public class Conversion
                     break;
                 case 4:
                     baseChoisi = "Binaire";
-                    Console.WriteLine($"Entrez un nombre {baseChoisi}: ");
-                    
+                    Console.Write($"Entrez un nombre {baseChoisi}: ");
+                    inputNumber = Console.ReadLine();
+                    BaseToDecimal(inputNumber, 2);
                     break;
                 case 5:
                     baseChoisi = "Octal";
-                    Console.WriteLine($"Entrez un nombre {baseChoisi}: ");
-                    
+                    Console.Write($"Entrez un nombre {baseChoisi}: ");
+                    inputNumber = Console.ReadLine();
+                    BaseToDecimal(inputNumber, 8);
                     break;
                 case 6:
                     baseChoisi = "Hexadecimal";
-                    Console.WriteLine($"Entrez un nombre {baseChoisi}: ");
-                    
-                    
-                    valueNumbereOk = int.TryParse(Console.ReadLine(), out choiseNumber);
-                    BaseToDecimal(choiseNumber, 16);
-                    
+                    Console.Write($"Entrez un nombre {baseChoisi}: ");
+                    inputNumber = Console.ReadLine();
+                    BaseToDecimal(inputNumber, 16);
                     break;
             }
             
@@ -98,10 +97,63 @@ public class Conversion
     }
     
 
-    static void BaseToDecimal(int number, int baseX)
+    static void BaseToDecimal(string numbers, int baseX)
     {
+        int result = 0;
+        int counter = 0;
         
+        if (string.IsNullOrEmpty(numbers))
+        {
+            Console.WriteLine("Result: 0");
+            return;
+        }
         
+        numbers = numbers.ToUpper();
         
+        for (int i = numbers.Length - 1; 0 <= i; i--)
+        {
+            int digits = (numbers[i] - '0');
+            int values = char.ToUpper(numbers[i]);
+
+
+            if (baseX == 2)
+            {
+                if (digits < 0 || digits >= 2)
+                {
+                    Console.WriteLine("Valeur invalide reesayez");
+                    return;
+                }
+            }
+            
+            if(values >= 'A' && values <= 'F')
+            {
+                switch (values)
+                {
+                    case 'A':
+                        digits = 10;
+                        break;
+                    case 'B':
+                        digits = 11;
+                        break;
+                    case 'C':
+                        digits = 12;
+                        break;
+                    case 'D':
+                        digits = 13;
+                        break;
+                    case 'E':
+                        digits = 14;
+                        break;
+                    case 'F':
+                        digits = 15;
+                        break;
+                }
+            }
+                
+            result += digits * Convert.ToInt32(Math.Pow(baseX, counter));
+            
+            counter++;
+        }
+        Console.WriteLine($"Result: {result}");
     }
 }
