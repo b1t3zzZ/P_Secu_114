@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("P_Secu_Morse")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0182c64e3e3d5bde003de7e5d081d47638086936")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8415a179896556fdd13f88f6601cc3f2aee8ebff")]
 [assembly: System.Reflection.AssemblyProductAttribute("P_Secu_Morse")]
 [assembly: System.Reflection.AssemblyTitleAttribute("P_Secu_Morse")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
