@@ -1,0 +1,24 @@
+18.11.2026
+135 - 
+J'ai fait un organigramme. J'au relus le CdC
+Faire les traduction en morse. J'ai fait un class **.
+
+25.11.2026
+90 - Finition de traduction en morse. Creation de l'organigramme.
+Preparation de bases pour conversateurs
+
+02.12.2026
+90 - Faire les conversateurs de decimal à bianire, octal, hexadecimal (fini)
+45 - Faire les conversateurs de binaire, octal, hexadecimal à decimal
+
+09.12.2026
+45 - Je lisais le cdc de Stegano et j'ai fait une organigramme
+90 - J'ai commencé à faire le steganographie
+
+16.12.2026
+90 - J'ai fini le steganographie
+45 - J'ai mis les commentaires et j'ai structuré mon code de maniére propre
+
+23.12.2026
+45 - Recheck final du code
+90 - Le projet rendu

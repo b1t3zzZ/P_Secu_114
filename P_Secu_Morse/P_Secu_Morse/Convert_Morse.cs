@@ -76,7 +76,6 @@ public class Convert_Morse
             {
                 result += "/ ";
             }
-            // Les autres caractères (accents, chiffres, ponctuation) sont ignorés sans erreur
         }
 
         return result.TrimEnd();
